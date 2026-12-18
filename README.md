@@ -23,7 +23,7 @@ git clone https://github.com/OneMartDor/obf_enc
 cd /storage/emulated/0/Download/Pyo-Encrypted-main/py_compile_enc
 ```
 ```
-python Eval_obf.py
+python RezaaSniff_obf.py
 ```
 
 ```
